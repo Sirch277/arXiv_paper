@@ -131,5 +131,13 @@
       "2611.08860"
     ],
     "digest": "digests/digest_2026-11-09.md"
+  },
+  {
+    "at": "2026-11-30T04:59:06.290685+00:00",
+    "papers_considered": 2,
+    "flagged": [
+      "2611.30288"
+    ],
+    "digest": "digests/digest_2026-11-30.md"
   }
 ]

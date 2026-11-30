@@ -334,5 +334,21 @@
     "flagged": false,
     "rationale": "matched keywords: sentiment analysis",
     "processed_at": "2026-11-09T03:33:57.487724+00:00"
+  },
+  "2611.30288": {
+    "title": "Face Is Not All You Need: MIME Benchmark for Incomplete Multimodal Emotion Recognition",
+    "summary": "Multimodal Emotion Recognition (MER) is a fundamental task in multimedia understanding, where state-of-the-art methods have achieved prominent success relying on the assumption of complete, well-aligned multimodal inputs. However, real-world unconstrained scenarios often suffer from unpredictable modality degradation and information loss, leading to catastrophic performance collapse of existing MER models that heavily depend on facial cues as the core inference anchor.",
+    "relevance": 0.84,
+    "flagged": true,
+    "rationale": "matched keywords: ERC, multimodal emotion",
+    "processed_at": "2026-11-30T04:59:06.212927+00:00"
+  },
+  "2611.36255": {
+    "title": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis",
+    "summary": "Implicit Sentiment Analysis (ISA) demands complex reasoning often absent in standard supervised models. This paper explores the potential of parameter-efficient fine-tuning (PEFT) for ISA using Gemma-7B with Low-Rank Adaptation (LoRA).",
+    "relevance": 0.3,
+    "flagged": false,
+    "rationale": "matched keywords: sentiment analysis",
+    "processed_at": "2026-11-30T04:59:06.289284+00:00"
   }
 }
