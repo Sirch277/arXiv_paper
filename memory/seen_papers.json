@@ -350,5 +350,21 @@
     "flagged": false,
     "rationale": "matched keywords: sentiment analysis",
     "processed_at": "2026-11-30T04:59:06.289284+00:00"
+  },
+  "2612.14667": {
+    "title": "Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices",
+    "summary": "In this paper, we present a deep learning pipeline for multimodal emotion recognition that utilizes Swin Transformers and Dynamic Weighted Gating (SWIN-DWG), where the encoder's mechanism is designed sequentially to alternate between cross-attention and self-attention, thereby enhancing the ability to learn multimodal features from the EEG-AudioVideo (EAV) dataset and achieving a mean accuracy of 79.24%, which represents an 8.38% improvement over a recent pipeline. Next, we propose a non-independent and identically distributed (non-IID) multimodal data partitioning criteria, specifically for the EAV dataset.",
+    "relevance": 0.54,
+    "flagged": true,
+    "rationale": "matched keywords: multimodal emotion",
+    "processed_at": "2026-12-14T11:27:22.422204+00:00"
+  },
+  "2612.11281": {
+    "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+    "summary": "Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded boards. Model compression aims to make these models smaller and faster while keeping nearly the same accuracy, through pruning, knowledge distillation, and quantization.",
+    "relevance": 0.48,
+    "flagged": true,
+    "rationale": "matched keywords: ERC, sentiment analysis",
+    "processed_at": "2026-12-14T11:27:22.422992+00:00"
   }
 }
