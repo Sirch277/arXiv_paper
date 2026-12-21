@@ -366,5 +366,29 @@
     "flagged": true,
     "rationale": "matched keywords: ERC, sentiment analysis",
     "processed_at": "2026-12-14T11:27:22.422992+00:00"
+  },
+  "2612.25920": {
+    "title": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
+    "summary": "Emotion recognition in conversation (ERC) requires inferring affect that is often implicit, context-dependent, and unevenly distributed across classes. Large language model (LLM) approaches enrich transcripts with history, emotion interpretations, and retrieved demonstrations, but it remains unclear whether voice and face still help once text is enriched.",
+    "relevance": 0.72,
+    "flagged": true,
+    "rationale": "matched keywords: emotion recognition in conversation, ERC",
+    "processed_at": "2026-12-21T03:00:39.329623+00:00"
+  },
+  "2612.22583": {
+    "title": "Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis",
+    "summary": "Sentiment analysis is widely applied to social media data in interdisciplinary research, including public health. Despite recent advances in NLP, many such analyses still rely on traditional methods, such as lexicons, highlighting a disconnect between non-expert users and NLP research.",
+    "relevance": 0.3,
+    "flagged": false,
+    "rationale": "matched keywords: sentiment analysis",
+    "processed_at": "2026-12-21T03:00:39.330420+00:00"
+  },
+  "2612.22007": {
+    "title": "Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023-2024 Israel-Hamas War",
+    "summary": "This study examines the application of computational models, particularly Aspect-Based Sentiment Analysis (ABSA), to the analysis of political communication in online spaces. The paper provides an in-depth analysis of affective polarization in user-generated content on YouTube Shorts related to the 2023-2024 Israel-Hamas war.",
+    "relevance": 0.96,
+    "flagged": true,
+    "rationale": "matched keywords: sentiment analysis, aspect-based sentiment",
+    "processed_at": "2026-12-21T03:00:39.331287+00:00"
   }
 }
